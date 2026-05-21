@@ -1,0 +1,27 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/"
+  to = "/page_1_Menu/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/menu"
+  to = "/page_1_Menu/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/about"
+  to = "/page_2_About/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/careers"
+  to = "/page_3_Careers/careers.html"
+  status = 200
+
+[[redirects]]
+  from = "/admin"
+  to = "/page_3_Careers/admin.html"
+  status = 200

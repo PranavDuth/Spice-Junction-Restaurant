@@ -1,0 +1,46 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spice Junction - Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Spice Junction</h1>
+    <p>Where Every Dish Tells a Backstory</p>
+  </header>
+  <nav>
+    <a href="index.html" class="active">Menu</a>
+    <a href="../page_2_About/index.html">About</a>
+    <a href="../page_3_Careers/careers.html">Careers</a>
+  </nav>
+  <div class="filters" id="filters"></div>
+  <div class="menu-grid" id="menu-grid"></div>
+  <div class="cart-bar" id="cart-bar">
+    <span id="cart-count">0 items</span>
+    <span id="cart-total">₹0</span>
+    <button id="view-cart-btn">View Cart</button>
+  </div>
+
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-drawer-header">
+      <h3>Your Cart</h3>
+      <button id="close-cart-btn">&#x2715;</button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <p class="cart-empty">Your cart is empty.</p>
+    </div>
+    <div class="cart-footer" id="cart-footer" style="display:none;">
+      <div class="cart-footer-total">Total: <strong id="drawer-total">₹0</strong></div>
+      <button class="place-order-btn" id="place-order-btn">Place Order</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

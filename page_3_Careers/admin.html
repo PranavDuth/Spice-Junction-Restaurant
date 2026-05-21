@@ -1,0 +1,55 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Spice Junction</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div id="login-section">
+    <div class="login-box">
+      <h2>Admin Login</h2>
+      <p class="login-sub">Spice Junction Admin Only</p>
+      <div class="field">
+        <label for="admin-email">Email</label>
+        <input type="email" id="admin-email" placeholder="admin@spicejunction.in">
+      </div>
+      <div class="field">
+        <label for="admin-password">Password</label>
+        <input type="password" id="admin-password" placeholder="Password">
+      </div>
+      <span class="error" id="login-error"></span>
+      <button id="login-btn">Login</button>
+    </div>
+  </div>
+  <div id="dashboard-section" style="display: none;">
+    <div class="dash-header">
+      <h2>Applications Dashboard</h2>
+      <button id="logout-btn">Logout</button>
+    </div>
+    <div id="loading-msg">Loading applications...</div>
+    <div id="no-data-msg" style="display: none;">No applications received yet.</div>
+    <div class="table-wrap">
+      <table id="app-table" style="display: none;">
+        <thead>
+          <tr>
+            <th>S.No</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Position</th>
+            <th>Experience</th>
+            <th>Reason</th>
+            <th>Submitted At</th>
+          </tr>
+        </thead>
+        <tbody id="app-body"></tbody>
+      </table>
+    </div>
+  </div>
+  <script type="module" src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spice Junction - Careers</title>
+  <link rel="stylesheet" href="careers.css">
+</head>
+<body>
+  <nav>
+    <a href="../Page_1_Menu/index.html">Menu</a>
+    <a href="../Page_2_About/index.html">About</a>
+    <a href="careers.html" class="active">Careers</a>
+    <a href="admin.html" class="admin-link">Admin</a>
+  </nav>
+  <section class="hero">
+    <h1>Join Our Team at Spice Junction</h1>
+    <p>We are always looking for passionate cooking people . Apply below and let's create exotic cuisines together.</p>
+  </section>
+  <section class="form-section">
+    <form id="career-form" novalidate>
+      <div class="field">
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName" placeholder="Your full name">
+        <span class="error" id="err-name"></span>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="you@email.com">
+        <span class="error" id="err-email"></span>
+      </div>
+      <div class="field">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="10-digit mobile number">
+        <span class="error" id="err-phone"></span>
+      </div>
+      <div class="field">
+        <label for="position">Position Applied For</label>
+        <select id="position">
+          <option value="">Select a position</option>
+          <option>Chef</option>
+          <option>Waiter</option>
+          <option>Manager</option>
+          <option>Delivery</option>
+          <option>Cashier</option>
+        </select>
+        <span class="error" id="err-position"></span>
+      </div>
+      <div class="field">
+        <label for="experience">Experience (in years)</label>
+        <input type="number" id="experience" min="0" placeholder="0">
+        <span class="error" id="err-exp"></span>
+      </div>
+      <div class="field">
+        <label for="reason">Why should we hire you?</label>
+        <textarea id="reason" rows="5" placeholder="Minimum 20 characters"></textarea>
+        <span class="error" id="err-reason"></span>
+      </div>
+      <button type="submit" id="submit-btn">Submit Application</button>
+      <div id="success-msg" class="success-msg"></div>
+      <div id="form-error-msg" class="form-error-msg"></div>
+    </form>
+  </section>
+  <script type="module" src="careers.js"></script>
+</body>
+</html>
